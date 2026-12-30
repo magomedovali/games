@@ -2,7 +2,9 @@
 
 Браузерный 3D-шутер против зомби: три оружия, четыре типа противников и пять уровней.
 
-**Играть:** https://magomedovali.github.io/games/
+## [▶ Играть сейчас](https://htmlpreview.github.io/?https://github.com/magomedovali/games/blob/ac3af0f379eba8e05a7ea4e389b26d1174f6ccce/play.html)
+
+Откройте ссылку в Chrome или Edge на компьютере и нажмите **«Начать операцию»** или **Space**.
 
 В корне репозитория находится готовая сборка для GitHub Pages. Исходный код — в папке `app`.
 
