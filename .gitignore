@@ -1,0 +1,6 @@
+app/node_modules/
+app/dist/
+app/verification-shots/
+app/.game-build-files.json
+*.tsbuildinfo
+.DS_Store
